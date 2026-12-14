@@ -12,6 +12,7 @@ I hold a Bachelor's degree in Business Administration with an emphasis in Supply
 
 Education
 🎓 M.S. Data Science, University of Nebraska Omaha (in progress)
+
 🎓 B.B.A. Business Administration, Supply Chain Management emphasis, University of Nebraska Kearney
 
 
